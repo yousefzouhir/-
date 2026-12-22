@@ -1,0 +1,6 @@
+{
+  "name": "رفيق – Rafiq",
+  "description": "رفيقك في رحلة حفظ كتاب الله — تطبيق ذكي لتصحيح التلاوة ومراجعة الحفظ وأحكام التجويد برواية ورش عن نافع.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="رفيق">
+  <rect width="128" height="128" rx="28" fill="#11382B"/>
+  <g transform="translate(64 64)" fill="none" stroke="#C9A452" stroke-width="3.2" stroke-linejoin="round">
+    <rect x="-32" y="-32" width="64" height="64"/>
+    <rect x="-32" y="-32" width="64" height="64" transform="rotate(45)"/>
+  </g>
+  <path d="M64 78c-7-5-16-6-22-4V49c6-2 15-1 22 4 7-5 16-6 22-4v25c-6-2-15-1-22 4z" fill="#C9A452"/>
+  <path d="M64 53v25" stroke="#11382B" stroke-width="2"/>
+</svg>
